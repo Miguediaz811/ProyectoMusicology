@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Oswald:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5vh 2vw;
+    background-color:#2c2c2c;
+}
+
+.busqueda{
+    cursor: pointer;
+}
+
+.busqueda:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+/* section 1*/
+.section1{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    padding-left: 7vw;
+    background-image: url('../assets/images/background.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.section1 h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10vw; /* tamaño relativo */
+    font-weight: 300;
+}
+
+.section1 h2 {
+    font-size: 2vw;
+    font-weight: 400;
+    margin-top: 2vh;
+    max-width: 50vw;
+    line-height: 1.5;
+}
+
+.btn{
+    margin-top: 4vh;
+    font-size: 1.8vw;
+    padding: 2vh 4vw;
+    border: none;
+    border-radius: 1vw;
+    background-color: #fb641c;
+    color: white;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    
+}
+
+/* section 2 */
+.section2{
+    background-color: #fb641c;
+    color: white;
+    text-align: center;
+    padding: 10vh 5vw;
+}
+
+.section2 h1{
+    font-family: 'Oswald', sans-serif;
+    font-size: 6vw;
+    margin-bottom: 2vh;
+}
+
+.section2 h2{
+    font-size: 2vw;
+    font-weight: 300;
+    margin-bottom: 5vh;
+    max-width: 60vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section2 .cajas{
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+    flex-wrap: wrap;
+}
+
+.div1{
+    width: 25vw;
+    background-color: #2c2c2c;
+    padding-bottom: 3vh;
+}
+
+.div1 img{
+    width: 100%;
+    height: auto;
+}
+
+.div1 h1{
+    font-size: 2vw;
+    margin: 2vh 0 1vh;
+}
+
+.div1 h2{
+    font-size: 1.2vw;
+    font-weight: 300;
+    padding: 0 1vw;
+}
+
+/* section */
+.section3{
+    background-color: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 10vh 5vw;
+}
+
+.section3 h1{
+    font-family: 'Oswald', sans-serif;
+    font-size: 6vw;
+    margin-bottom: 2vh;
+}
+
+.section3 h2{
+    font-size: 2vw;
+    font-weight: 300;
+    margin-bottom: 5vh;
+    max-width: 60vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section3 .cajas{
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+    flex-wrap: wrap;
+}
+
+.caja{
+    background-color: #fb641c;
+    width: 22vw;
+    padding: 4vh 2vw;
+    border-radius: 1vw;
+}
+
+.caja img{
+    width: 6vw;
+    margin-bottom: 2vh;
+}
+
+.caja h1{
+    font-size: 2vw;
+    margin-bottom: 1vh;
+}
+
+.caja h2{
+    font-size: 1.2vw;
+    font-weight: 300;
+    margin-bottom: 3vh;
+}
+
+.caja button{
+    background-color: #2c2c2c;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    font-size: 1.5vw;
+    padding: 1.5vh 3vw;
+    cursor: pointer;
+}
+
+/* Footer */
+footer{
+    font-family: 'Oswald', sans-serif;
+    background-color: #fb641c;
+    text-align: center;
+    padding: 4vh;
+    color: white;
+    font-size: 1.2vw;
+    font-weight: 300;
+}
+
+@media (max-width: 1279px) {
+
+    .section2 h2{
+        font-size: 1.5vw;
+    }
+
+    .section3 h2{
+        font-size: 1.5vw;
+    }
+
+    footer{
+        font-size: 1.5vw;
+    }
+}
+
+@media (max-width: 920px) {
+    .section2 h2{
+        font-size: 1.8vw;
+    }
+
+    .section3 h2{
+        font-size: 1.8vw;
+    }
+
+    footer{
+        font-size: 1.8vw;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .section1 h2{
+        font-size: 3vw;
+    }
+
+    .section2 h2{
+        font-size: 2vw;
+    }
+
+    .section3 h2{
+        font-size: 2vw;
+    }
+
+    footer{
+        font-size: 2vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .section1 h2{
+        font-size: 3.3vw;
+    }
+
+    .section2 h2{
+        font-size: 2.3vw;
+    }
+
+    .section3 h2{
+        font-size: 2.3vw;
+    }
+
+    footer{
+        font-size: 2.3vw;
+    }
+}
